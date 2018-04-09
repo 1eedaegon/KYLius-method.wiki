@@ -8,7 +8,6 @@ KYLius-method 위키에 오신 것을 환영합니다.
  * 아이디어는 일단 제시하기
  * 유용한 자료(논문)나 코드는 공유하기
  * 최선을 다하기
- * 상처받지 말기
 
 ## WE DO ##
 * **Reseach Neural-network**
