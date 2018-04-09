@@ -1,5 +1,4 @@
-Welcome to KYLius-method's wiki.  
-We are AI-developer, Data analyst, Devops  
+Welcome to KYLius-method's wiki. We are AI-developer, Data analyst, Devops  
   
 KYLius-method 위키에 오신 것을 환영합니다.   
 저희는 머신러닝/신경망과 데이터분석, 클라우드 플랫폼을 공부하고 있습니다.
