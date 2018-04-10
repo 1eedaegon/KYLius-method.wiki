@@ -1,7 +1,7 @@
 Welcome to KYLius-method's wiki. We are AI-developer, Data analyst, Devops  
   
 KYLius-method 위키에 오신 것을 환영합니다.   
-저희는 머신러닝과 신경망, 데이터분석, 클라우드 플랫폼을 공부하고 있습니다.
+저희는 기계학습과 신경망, 데이터분석, 클라우드 플랫폼을 공부하고 있습니다.
 
 ## RULE ##
 * **깃허브 자주 이용하기**
