@@ -12,7 +12,7 @@ KYLius-method 위키에 오신 것을 환영합니다.
 ## WE DO ##
 * **Reseach Neural-network**
  * Hyper-parameter tuning
- * DeepLearning modeling
+ * Deep learning modeling
  * Data pipeline construction
 
 
